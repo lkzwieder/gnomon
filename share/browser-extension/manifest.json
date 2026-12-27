@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Gnomon Site Tracker",
+  "version": "1.0.0",
+  "description": "Shares only the active site host with the local gnomon tracker.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArFaRUFqnHfykPOM4LZPz1xFHtmr1Y+3UUQpMlHcD2PPTcW2MDot6vMYh4BsaM67pCDhxH0wDSA8YQlPvZeNkYLPn9kqcQF85630T0KG55MSl2wtRenXL2X3Tr6SKkRglVeDViGETFtsgsbsYx1vBuRiSBuL4blUhx8AXJg9ZLtSfb32XafIj2Km5qlLmiCgeljKsJAZXIlAmXoKPh9xX6Pt/StV9a9pTTCgd0n3c4dX464xekfY6QGCmXWEQKUoW11Fkf9xAvoq6rZA0h2aYKOZbyGMXUxQ2ch6kdmJBWLk2HfTJJ+7flZi2rrw7VD7A5CXRvWvWgtaDsMsjmU9YSwIDAQAB",
+  "permissions": [
+    "tabs",
+    "nativeMessaging",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Gnomon Site Tracker"
+  }
+}

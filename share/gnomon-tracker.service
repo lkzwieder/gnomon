@@ -1,0 +1,15 @@
+[Unit]
+Description=Gnomon screen time tracker
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=simple
+# Resolve gnomon from the local install first, then from the package path.
+ExecStart=/usr/bin/env PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin gnomon track
+Restart=on-failure
+RestartSec=3
+Nice=10
+
+[Install]
+WantedBy=graphical-session.target

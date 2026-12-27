@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Gnomon
+Comment=Screen time in light and shadow
+Comment[es]=Tiempo de pantalla en luz y sombra
+Comment[da]=Skærmtid i lys og skygge
+Comment[ar]=وقت الشاشة في الضوء والظل
+Exec=gnomon open
+Icon=gnomon
+Terminal=false
+Categories=Utility;Monitor;
+StartupWMClass=gnomon

@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="AuroraBackground.qml">AuroraBackground.qml</file>
+        <file alias="GaugeDial.qml">GaugeDial.qml</file>
+        <file alias="Logomark.qml">Logomark.qml</file>
+        <file alias="MetricTile.qml">MetricTile.qml</file>
+        <file alias="PulseBars.qml">PulseBars.qml</file>
+        <file alias="WeekBars.qml">WeekBars.qml</file>
+        <file alias="gnomon.svg">../share/gnomon.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/es.json">i18n/es.json</file>
+        <file alias="i18n/da.json">i18n/da.json</file>
+        <file alias="i18n/ar.json">i18n/ar.json</file>
+    </qresource>
+</RCC>
