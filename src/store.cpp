@@ -133,7 +133,7 @@ QHash<QString, QString> siteRules() {
                              "twitch.tv", "netflix.com"})
         add(host, "Media");
     for (const char *host : {"hackerone.com", "bugcrowd.com", "linear.app", "sharepoint.com", "docs.google.com", "drive.google.com", "calendar.google.com",
-                             "chatgpt.com", "nvd.nist.gov",
+                             "claude.ai", "chatgpt.com", "nvd.nist.gov",
                              "stripe.com", "invoice.stripe.com", "notion.so", "linkedin.com"})
         add(host, "Work");
     for (const char *host : {"github.com", "gitlab.com", "huggingface.co", "hub.docker.com", "stackoverflow.com",
@@ -344,7 +344,7 @@ QString categoryForApp(const QString &appId) {
              "podcast", "media"}))
         return "Media";
     if (has({"granola", "obsidian", "notion", "libreoffice", "soffice", "sparkdash", "fileblade",
-             "folio", "nautilus", "thunar", "dolphin", "keepass", "bitwarden", "chatgpt"}))
+             "folio", "nautilus", "thunar", "dolphin", "keepass", "bitwarden", "claude", "chatgpt"}))
         return "Work";
     if (has({"obs", "blender", "kdenlive", "gimp", "inkscape", "krita", "figma", "davinci", "shotcut",
              "audacity", "comfy"}))
@@ -438,6 +438,7 @@ QString appDisplayName(const QString &appId) {
     if (has("spotify")) return "Spotify";
     if (has("obsidian")) return "Obsidian";
     if (has("granola")) return "Granola";
+    if (has("claude")) return "Claude";
     if (has("opencode")) return "OpenCode";
     if (has("obsproject") || id == "obs") return "OBS Studio";
     if (has("multiviewer")) return "F1 Multiviewer";
